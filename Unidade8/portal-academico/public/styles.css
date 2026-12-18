@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.container {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem 3rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+input, button {
+  padding: 0.6rem 0.75rem;
+  font-size: 1rem;
+}
+
+button:focus-visible, input:focus-visible {
+  outline: 3px solid #0f52ba;
+  outline-offset: 2px;
+}
+
+.status {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.status[data-kind="success"] {
+  background: #ecfdf5;
+  border-color: #10b981;
+}
+
+.status[data-kind="error"] {
+  background: #fef2f2;
+  border-color: #ef4444;
+}

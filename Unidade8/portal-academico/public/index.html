@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Acadêmico — Unidade 8</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Portal Acadêmico</h1>
+        <p>Protótipo didático com validação de domínio, cache, BST e rotas por BFS.</p>
+      </header>
+
+      <div id="status-region" role="status" aria-live="polite" class="status"></div>
+
+      <section aria-labelledby="cadastro-titulo">
+        <h2 id="cadastro-titulo">Cadastro de estudante</h2>
+        <form id="register-form">
+          <label for="reg-matricula">Matrícula (7 dígitos)</label>
+          <input id="reg-matricula" name="matricula" required inputmode="numeric" />
+
+          <label for="reg-nome">Nome</label>
+          <input id="reg-nome" name="nome" required />
+
+          <label for="reg-curso">Curso</label>
+          <input id="reg-curso" name="curso" required />
+
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="consulta-titulo">
+        <h2 id="consulta-titulo">Consulta e histórico</h2>
+        <form id="lookup-form">
+          <label for="lookup-matricula">Matrícula para consulta</label>
+          <input id="lookup-matricula" name="matricula" required />
+          <button type="submit">Consultar</button>
+        </form>
+        <button id="undo-name-btn" type="button">Desfazer última alteração de nome</button>
+      </section>
+
+      <section aria-labelledby="chamados-titulo">
+        <h2 id="chamados-titulo">Chamados e cursos</h2>
+        <button id="next-ticket-btn" type="button">Atender próximo chamado</button>
+
+        <form id="course-form">
+          <label for="course-name">Curso para contagem</label>
+          <input id="course-name" name="curso" required />
+          <button type="submit">Contar estudantes</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="rota-titulo">
+        <h2 id="rota-titulo">Consulta de rota</h2>
+        <form id="route-form">
+          <label for="origin-sector">Origem</label>
+          <input id="origin-sector" name="origem" required />
+
+          <label for="destination-sector">Destino</label>
+          <input id="destination-sector" name="destino" required />
+
+          <button type="submit">Buscar rota</button>
+        </form>
+      </section>
+
+      <pre id="output" aria-live="polite"></pre>
+    </main>
+    <script type="module" src="../dist/ui/portalController.js"></script>
+  </body>
+</html>

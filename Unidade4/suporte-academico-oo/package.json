@@ -1,0 +1,6 @@
+{
+  "name": "suporte-academico-oo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/app.js"
+}
